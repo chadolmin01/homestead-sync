@@ -1,4 +1,4 @@
-#homestead-sync	2026-12-16 23:31	3847
+#homestead-sync	2026-12-17 01:21	3848
 soft	dee0272d357103a0d1886896c84867f019cd53e4	-	-	config/.puzzle_cache/mojangstudios.png
 soft	1233bc5e9b76ae23493ad31db26e92b7da397270	-	-	config/CoroUtil/General.toml
 soft	539ec2e41a1b99dc19793940085c6542735a590f	-	-	config/InventoryHUD/trinkets.json
@@ -40,12 +40,12 @@ soft	e1ffcd3906db708b70fedc2a003796361b514260	-	-	config/betterstrongholds/fabri
 soft	7781a21b597db4c7d137a86fecb4842fcfc1949f	-	-	config/betterstrongholds/fabric-1_20/itemframes.json
 soft	fb5cd1297dbaf29d2556a74792cee9c241fd5895	-	-	config/betterstrongholds/fabric-1_20/ores.json
 soft	9f1b323847f057d1ff92536c638cc9cc8122f741	-	-	config/betterstrongholds/fabric-1_20/rareblocks.json
-soft	23a8c82940775a7fece97bdcb53bb6ad72cbb17a	@files/23a8c82940775a7fece97bdcb53bb6ad72cbb17a	568d5ec306e97e92b8e7bdeecf3fbc135602df6c	config/bhmenu/bhmenu-general.properties
-soft	649d595d2c8b033bab489eccd8960f79e63d64e4	@files/649d595d2c8b033bab489eccd8960f79e63d64e4	3ef836d12ade58ec0365f3ce1f67034cd6f48ad9	config/bhmenu/bhmenu-public_server_list.properties
-soft	80f66901a01a57979edfebe318827e37d06dbe67	@files/80f66901a01a57979edfebe318827e37d06dbe67	4bc04b67a12445d50a36a3a79e795a04db3497db	config/bhmenu/bhmenu-server_creator_banner.properties
+soft	b89a2caaeac92f736f12e0c9b7ffaec68338c14c	@files/b89a2caaeac92f736f12e0c9b7ffaec68338c14c	568d5ec306e97e92b8e7bdeecf3fbc135602df6c,23a8c82940775a7fece97bdcb53bb6ad72cbb17a,32cf4209f1095682955a4fc5324b426832294ef8,de6a05d5b6336449bf0c1d35513a307c398cf3fc	config/bhmenu/bhmenu-general.properties
+soft	5e0cd1177e8786f6fd13a48456ccb27a41e355a7	@files/5e0cd1177e8786f6fd13a48456ccb27a41e355a7	3ef836d12ade58ec0365f3ce1f67034cd6f48ad9,649d595d2c8b033bab489eccd8960f79e63d64e4,81346142c7614f77c840cb68882fa7c0c4228ae2,2c75a8266091b204a8b8054d69e16ec0b5f97bc1	config/bhmenu/bhmenu-public_server_list.properties
+soft	790fa7a573567ecabe0b1b3c41537667935d402e	@files/790fa7a573567ecabe0b1b3c41537667935d402e	4bc04b67a12445d50a36a3a79e795a04db3497db,80f66901a01a57979edfebe318827e37d06dbe67,03c74d57a433f3941db51a997d87b663edd66a22,89b9e539ca5a1f9033bb2c38c4d0ea81a138d814	config/bhmenu/bhmenu-server_creator_banner.properties
 soft	07e249aa403139f9f8050a01742ff5e16848282e	-	-	config/biomeswevegone/mob_spawn.json
 soft	17b020f037c64fb06acede658ba1ad0fb3aefcc2	-	-	config/biomeswevegone/trades.json
-soft	97511b9ed66c5cb9e51e98d959a9d054c9bee6e3	-	-	config/biomeswevegone/world_generation.json
+soft	97511b9ed66c5cb9e51e98d959a9d054c9bee6e3	-	2a25992d4203b17367eaa09e2a4069cafb697bcf	config/biomeswevegone/world_generation.json
 soft	e1edcc62a56d3f1318009748f6eaafbaa6f65490	-	-	config/blockrunner-client.toml
 soft	3a87675b6deed7c0c073bd6003a90072a0406872	-	-	config/blockrunner.json
 soft	c185dacbc9b54a55e495a2bb98a2276226bc9ab2	-	-	config/boatiview/client.toml
@@ -121,7 +121,7 @@ soft	b2d6d32f1ea3048185824126ec625e3ddd19e29c	-	-	config/euphoria_patcher/settin
 soft	500bc5d084638de5056162daee3a9e2339364169	-	-	config/expanded-delight.json
 soft	eb8c03700a9bfe561c31fde0d65ed4c14e89db43	-	-	config/explorerscompass.json
 soft	11e342d3e3b95e8c6bc9dec8e5c10615b2b8e6d5	-	-	config/extremesoundmuffler.json5
-soft	9eafbe46cb79d046743029871e2ad3b0a2df74a8	@files/9eafbe46cb79d046743029871e2ad3b0a2df74a8	5965447c51748f9f3f5ba0b2a73dd4d10cf25f55	config/fabric/indigo-renderer.properties
+soft	7edcb07d66750b16fc19eece2df3d1dce1271759	@files/7edcb07d66750b16fc19eece2df3d1dce1271759	5965447c51748f9f3f5ba0b2a73dd4d10cf25f55,9eafbe46cb79d046743029871e2ad3b0a2df74a8,53564413afb7ba877484d4e67356008eb49d44d2,dce07dea55907a5f8e02d2b6e5b7a4f4409858d4	config/fabric/indigo-renderer.properties
 soft	eab9a142474680627e71929228abccc2c8d50cc7	-	-	config/fabricskyboxes-config.json
 soft	6cbf1fc0709b24065a76848f3f50f6274bfa141d	-	-	config/fallingtrees_client.json
 soft	b8dd29987d6ad4af4e5a4fbdb21739136c954875	-	-	config/fallingtrees_common.json
@@ -256,9 +256,9 @@ soft	a1c9a15598273ea3eb505d6bf5948dd202e934c7	-	-	config/icys-better-horses.json
 soft	5f81abbe15ea2c1483e58cadf7dc6907f1a5d698	@files/5f81abbe15ea2c1483e58cadf7dc6907f1a5d698	-	config/imblocker.json
 soft	adcb21b0ad5f7f1c124517ff64fc701a737e4ea1	-	-	config/immediatelyfast.json
 soft	2be14702657f6a2944cc1e347f848f2dd1bc9903	-	-	config/immersive_furniture.json
-soft	f818b40f70b4d5346fc6dcb4b09bff6ae920cf85	@files/f818b40f70b4d5346fc6dcb4b09bff6ae920cf85	e816565bd79ff9d7942f8fa4d2a29839ed7082ac	config/indium-renderer.properties
+soft	c44578b9c1eb38457a849412af50492e99b291e2	@files/c44578b9c1eb38457a849412af50492e99b291e2	e816565bd79ff9d7942f8fa4d2a29839ed7082ac,f818b40f70b4d5346fc6dcb4b09bff6ae920cf85,3c1c268b64cb673ea638a198f7b4d04ea578b5fa,d29edb044316503d2bffc80eb089c75de9ddb9ab	config/indium-renderer.properties
 soft	bd5f5356af8a0e0366743ffeada0067ecbc91945	-	-	config/inventoryhud.json
-soft	4ab4925271e5ad1b6b97f0bdd128dcb928ee9811	@files/4ab4925271e5ad1b6b97f0bdd128dcb928ee9811	e10b5185e3c4df2231943b2c78f0f293ea08b1bc	config/iris.properties
+soft	a3a0018656c10602d1a6ab30f7a75019015b98fc	@files/a3a0018656c10602d1a6ab30f7a75019015b98fc	e10b5185e3c4df2231943b2c78f0f293ea08b1bc,4ab4925271e5ad1b6b97f0bdd128dcb928ee9811,753e23f7d52c090cb883310bc7e2731dd0fcba91,73872b51a1b154c67cee288e96c3c8a288905d9b	config/iris.properties
 soft	bba7e59ac75f2db4f7c9a53f812cc856abe1a028	-	-	config/item_obliterator.json5
 soft	8b3297cc5db5ed84dd48d2905fb21ee3063e0e25	-	-	config/jade/hide-blocks.json
 soft	548656ff89ad489730a4b5fdf071a6e98fcd5033	-	-	config/jade/hide-entities.json
@@ -325,7 +325,7 @@ soft	f2a2ac2ecceb4049f659a1295861c43dac64d0d8	-	-	config/labels-client.json
 soft	51d8fb077a831c55bcf1bab3dbe9c642f5710833	-	-	config/lambdynlights.toml
 soft	33687429a815713381265a568f7cf7c6e7a47ac2	-	-	config/lavender_client_storage.json
 soft	2170c076f7c897ed2cc0d720511110ffe109a9e6	-	-	config/letmedespawn.json
-soft	3d77c85625bcad6994500279424e3b9534a24371	@files/3d77c85625bcad6994500279424e3b9534a24371	b81f755dd547c92a715b7edda098dc897a97d4a0	config/libraryferret_1.properties
+soft	797753a1d686a5688104580a60db0382f77993f0	@files/797753a1d686a5688104580a60db0382f77993f0	b81f755dd547c92a715b7edda098dc897a97d4a0,3d77c85625bcad6994500279424e3b9534a24371,b9b1414808dbd1ece1596db5c673675687c198bc,a783b547502901377cb49a551d6b53bdeabdf3f6	config/libraryferret_1.properties
 soft	d4d30939d76f2e3e7ab2736e9649be0abcc310c0	-	-	config/lithium.properties
 soft	d8ab129158fc6ff5d685a9938528ec1d35c83e48	-	-	config/lithostitched.json
 soft	3caeeab29fe3355646b96e213b931828dd514476	-	-	config/lmft.json
@@ -987,7 +987,7 @@ strict	fd4efd71279b299721edf651bffd9c043554b8a6	-	-	config/openloader/resources/
 strict	ca328b79744cf3dc998f52a63fea90bd070c1c54	-	-	config/openloader/resources/patchouli/assets/squish/patchouli_books/squish_guidebook/ko_kr/entries/getting_started/intro.json
 strict	523d13aeff129ea3ea63a0002493fa27b936ee4e	-	-	config/openloader/resources/patchouli/pack.mcmeta
 soft	261f68ad349ee8e355df976d1e9ea27960b81dce	-	-	config/openpartiesandclaims-server.toml
-soft	61c623231c9c86b8a977841d73204fe5cbb9ba21	@files/61c623231c9c86b8a977841d73204fe5cbb9ba21	6e484b9b8b14da4729b67e9baa752e65b8f1c968	config/packetfixer.properties
+soft	77b1e601414b0fba69c9c24261b66a78ef789960	@files/77b1e601414b0fba69c9c24261b66a78ef789960	6e484b9b8b14da4729b67e9baa752e65b8f1c968,61c623231c9c86b8a977841d73204fe5cbb9ba21,533febc5fd0ccdded8fca49493d387e6f3884e2f,d57ec1249c9b646671437e5e723b5b1180bb3b27	config/packetfixer.properties
 soft	8c2daa09b72554f7932dfe18a14f5de7c51039bf	-	-	config/particlerain.json
 soft	b5166a709d051ccb29df80d2886976a84e0ffd39	-	-	config/particlerain/config.json
 soft	a3cda0c7a58a55ccc32db19869e13bc9e9a003e7	-	-	config/particlerain/particles.json
@@ -1045,7 +1045,7 @@ soft	67a57605e82482d2c5bc11b2ea3e4160e35e33f5	-	-	config/serilum/starterkit/kits
 soft	08aa6a63660a91de3f4a33754246dbee08d8a7c8	-	-	config/serilum/starterkit/kits/inactive/Lumberjack.txt
 soft	29953138bd13bc758c5154d4ada9c00dccf7e166	-	-	config/serilum/starterkit/kits/inactive/Witch.txt
 soft	31a526d2cd4098142f20c82d7c711b0ab87a6f88	-	-	config/showmeyourskin-server.json
-soft	86394db1012f95b31b3001dec018368af61e657e	@files/86394db1012f95b31b3001dec018368af61e657e	350adfa496487c33cb27bcc55594f1932a8a58c9	config/showmeyourskin.json
+soft	3d97269c2209210f498cb6f36fb3259e87609581	@files/3d97269c2209210f498cb6f36fb3259e87609581	350adfa496487c33cb27bcc55594f1932a8a58c9,86394db1012f95b31b3001dec018368af61e657e,bd37feb2d399de257068d31ea854e0c3233aba5e,f83be75cfe39ce94c2851005a8eaad08955347c6	config/showmeyourskin.json
 soft	d46907fdfb97c78094e534b77e5ff0c7188653d8	-	-	config/shut_up_gl_error.json5
 soft	3b6eca76efbeeb5337e993c98c59925c91c75662	-	-	config/sidebar_buttons.json
 soft	01eff0600b562f4d944a7f1b7a86be5625df89b6	-	-	config/simple-rpc/server-entries.toml
@@ -1583,6 +1583,7 @@ strict	663fbe94a664951e384ebfaa0b463ddd769350fe	https://edge.forgecdn.net/files/
 strict	ec0ed5e0f2ce29e35eb2bc3ccad1bec62b8e9c62	https://edge.forgecdn.net/files/6076/732/supermartijn642corelib-1.1.18a-fabric-mc1.20.1.jar	-	mods/supermartijn642corelib-1.1.18a-fabric-mc1.20.1.jar
 strict	516b139c3ff9a06669546ae073d0e82c60c9f5b2	https://edge.forgecdn.net/files/9635/392/supplementaries-1.20-3.1.45-fabric.jar	-	mods/supplementaries-1.20-3.1.45-fabric.jar
 strict	69c3d2c787660af1dcd9273c78e16d781cf4cb31	https://edge.forgecdn.net/files/7440/332/suppsquared-1.20-1.1.29.jar	-	mods/suppsquared-1.20-1.1.29.jar
+strict	976aa825948f8299cfa537b2d56ed8ee3aa4ecdd	https://cdn.modrinth.com/data/xWpFUWnl/versions/yPgWI96G/swimming-horses-1.0.0%2Bmc1.20.1.jar	-	mods/swimming-horses-1.0.0+mc1.20.1.jar
 strict	927e8a82f1fe7fdeb893f5377719b70f7302c546	https://edge.forgecdn.net/files/7323/157/swingthrough-1.0.6%2b1.20.jar	-	mods/swingthrough-1.0.6+1.20.jar
 strict	1baaea1dd9f1ae4dd91907be7833bd5e0ab7b486	https://edge.forgecdn.net/files/6916/590/tameableminisheep-1.0.jar	-	mods/tameableminisheep-1.0.jar
 strict	7f19898c49c5433c84e0ba5ed0c82d10be9cd916	-	-	mods/tameableribbits-1.0.0.jar
@@ -3815,7 +3816,7 @@ soft	7776e01e4c1f16d0bb53ec6e5897fc380ec326f2	-	-	shaderpacks/_0EuphoriaPatches_
 soft	3e383b8e452f6fc80a7ba1f9616e4fe6e0eb0c59	-	-	shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/dh_terrain.vsh
 soft	4bcb48dbad0345f3ee17a661cfbe95fad167dafe	-	-	shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/dh_water.fsh
 soft	2c50f0bd7ecd1fd136ced87f865dc9540d5b2c38	-	-	shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/dh_water.vsh
-soft	f5e24c13677ec88bcc066c95a67592ae1ed7ab58	-	-	shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/errorTexts.glsl
+soft	f5e24c13677ec88bcc066c95a67592ae1ed7ab58	-	bc804627e7898af59db98ca749c9a57d4f027b39	shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/errorTexts.glsl
 soft	01362040132fd43ea992089cf6e36694c48a0907	-	-	shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/euphoria_patches.png
 soft	5a02132da1026a59aa5f5edbec537b93c79931c2	-	-	shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/euphoria_patches.png.mcmeta
 soft	c29d97994faa250037b2267e67f9da3ce3588b34	-	-	shaderpacks/_0EuphoriaPatches_ErrorShader/shaders/gbuffers_armor_glint.fsh

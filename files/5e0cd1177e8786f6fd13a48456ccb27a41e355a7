@@ -8,7 +8,7 @@
 #open_screen_button.vanilla_button - Turn the Public Server List button into a vanilla styled one.
 #open_screen_button.vanilla_button - Causes default vanilla graphics and might help with compatibility with other mods.
 #
-#Tue Dec 15 22:13:53 KST 2026
+#Thu Dec 17 01:19:37 KST 2026
 open_screen_button.y=-1
 open_screen_button.x=-1
 open_screen_button.width=0

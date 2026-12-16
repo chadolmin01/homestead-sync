@@ -5,69 +5,69 @@
   "fadeOutTime": 2.0,
   "global": {
     "pieces": {
-      "FEET": {
-        "transparency": 0
-      },
-      "HEAD": {
+      "CHEST": {
         "transparency": 0
       },
       "SHIELD": {
         "transparency": 100
       },
-      "CHEST": {
+      "HAT": {
+        "transparency": 100
+      },
+      "ELYTRA": {
+        "transparency": 100
+      },
+      "HEAD": {
         "transparency": 0
       },
       "LEGS": {
         "transparency": 0
       },
-      "ELYTRA": {
-        "transparency": 100
-      },
-      "HAT": {
-        "transparency": 100
+      "FEET": {
+        "transparency": 0
       }
     },
     "trims": {
+      "FEET": {
+        "transparency": 0
+      },
       "MAINHAND": {
         "transparency": 100
+      },
+      "LEGS": {
+        "transparency": 0
       },
       "CHEST": {
         "transparency": 0
       },
       "HEAD": {
-        "transparency": 0
-      },
-      "FEET": {
         "transparency": 0
       },
       "OFFHAND": {
         "transparency": 100
-      },
-      "LEGS": {
-        "transparency": 0
       }
     },
     "glints": {
-      "FEET": {
-        "transparency": 0
-      },
-      "HEAD": {
+      "CHEST": {
         "transparency": 0
       },
       "SHIELD": {
         "transparency": 100
       },
-      "CHEST": {
+      "HAT": {
+        "transparency": 100
+      },
+      "ELYTRA": {
+        "transparency": 100
+      },
+      "HEAD": {
         "transparency": 0
       },
       "LEGS": {
         "transparency": 0
       },
-      "ELYTRA": {
-        "transparency": 100
-      },
-      "HAT": {
-        "transparency": 100
+      "FEET": {
+        "transparency": 0
       }
     },
     "showInCombat": false,
