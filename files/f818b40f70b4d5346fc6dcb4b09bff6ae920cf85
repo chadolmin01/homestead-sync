@@ -1,0 +1,4 @@
+#Indium properties file
+#Tue Dec 15 22:13:55 KST 2026
+ambient-occlusion-mode=auto
+always-tesselate-blocks=auto
